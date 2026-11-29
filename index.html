@@ -9,20 +9,16 @@
     <meta name="keywords" content="Risala, رسالة, تطبيق مراسلة, تطبيق دردشة, messaging app, chat app, secure messaging, Android app, تطبيق أندرويد">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="Ayham Belal Megdadi">
-    <link rel="canonical" href="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/">
     
     <meta property="og:type" content="website">
     <meta property="og:title" content="Risala | رسالة — تطبيق مراسلة حديث">
     <meta property="og:description" content="تجربة تواصل حديثة تجمع بين البساطة، التصميم، والخصوصية.">
-    <meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/">
-    <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/assets/images/ay1.jpeg">
     <meta property="og:locale" content="ar_AR">
     <meta property="og:locale:alternate" content="en_US">
     
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Risala | رسالة — تطبيق مراسلة حديث">
     <meta name="twitter:description" content="تجربة تواصل حديثة تجمع بين البساطة، التصميم، والخصوصية.">
-    <meta name="twitter:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/assets/images/ay1.jpeg">
     
     <link rel="icon" type="image/png" href="assets/images/logo.png">
     
@@ -40,13 +36,11 @@
       "operatingSystem": "Android",
       "applicationCategory": "CommunicationApplication",
       "description": "تطبيق مراسلة حديث وسريع للتواصل مع من يهمك. تجربة مستخدم بسيطة، محادثات جماعية، وتحكم كامل بالخصوصية.",
-      "url": "https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/",
       "downloadUrl": "https://drive.google.com/file/d/1DomJi6JSAooV7PvcM05iyvvYNiqoo_uT/view?usp=sharing",
-      "image": "https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/assets/images/logo.png",
+      "image": "assets/images/logo.png",
       "author": {
         "@type": "Person",
-        "name": "Ayham Belal Megdadi",
-        "url": "https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/"
+        "name": "Ayham Belal Megdadi"
       },
       "offers": {
         "@type": "Offer",
@@ -61,7 +55,7 @@
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#" class="brand">
-                <img src="assets/images/logo.png" alt="Risala Logo" class="logo-img" onerror="this.style.display='none'">
+                <img src="assets/images/logo.png" alt="شعار رسالة" class="logo-img" width="44" height="44" onerror="this.hidden=true">
                 <span class="brand-text">Risala <span class="brand-ar">| رسالة</span></span>
             </a>
             
@@ -71,23 +65,23 @@
                 <a href="#showcase" data-en="Showcase" data-ar="لقطات">لقطات</a>
                 <a href="#about" data-en="About" data-ar="عن التطبيق">عن التطبيق</a>
                 <a href="#download" class="btn-nav" data-en="Download" data-ar="تحميل">تحميل</a>
-                <button id="lang-toggle" class="lang-btn">EN</button>
+                <button id="lang-toggle" class="lang-btn" type="button" aria-label="Change language">EN</button>
             </div>
 
-            <div class="mobile-menu-btn" id="mobile-menu-btn">
+            <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu-overlay">
                 <span></span><span></span><span></span>
-            </div>
+            </button>
         </div>
     </nav>
 
-    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay" aria-hidden="true">
         <div class="mobile-menu-content">
             <a href="#home" data-en="Home" data-ar="الرئيسية">الرئيسية</a>
             <a href="#features" data-en="Features" data-ar="الميزات">الميزات</a>
             <a href="#showcase" data-en="Showcase" data-ar="لقطات">لقطات</a>
             <a href="#about" data-en="About" data-ar="عن التطبيق">عن التطبيق</a>
             <a href="#download" class="btn-primary" data-en="Download" data-ar="تحميل">تحميل</a>
-            <button id="lang-toggle-mobile" class="lang-btn">EN</button>
+            <button id="lang-toggle-mobile" class="lang-btn" type="button" aria-label="Change language">EN</button>
         </div>
     </div>
 
@@ -101,13 +95,13 @@
                 <h1 data-en="Conversations.<br>Designed to connect." data-ar="مساحة تجمعك<br>بمن يهمّك.">مساحة تجمعك<br>بمن يهمّك.</h1>
                 <p data-en="Meet Risala — a modern messaging experience built around connection, simplicity and thoughtful design." data-ar="رسالة، تجربة تواصل حديثة تجمع بين البساطة، التصميم، والتواصل مع الأشخاص الذين يهمّونك.">رسالة، تجربة تواصل حديثة تجمع بين البساطة، التصميم، والتواصل مع الأشخاص الذين يهمّونك.</p>
                 <div class="hero-buttons">
-                    <a href="https://drive.google.com/file/d/1DomJi6JSAooV7PvcM05iyvvYNiqoo_uT/view?usp=sharing" target="_blank" class="btn-primary" data-en="Download for Android" data-ar="تحميل لأندرويد">تحميل لأندرويد</a>
+                    <a href="https://drive.google.com/file/d/1DomJi6JSAooV7PvcM05iyvvYNiqoo_uT/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-primary" data-en="Download for Android" data-ar="تحميل لأندرويد">تحميل لأندرويد</a>
                     <a href="#features" class="btn-secondary" data-en="Explore Features" data-ar="اكتشف الميزات">اكتشف الميزات</a>
                 </div>
             </div>
             <div class="hero-visual">
                 <div class="hero-image-wrapper">
-                    <img src="assets/images/ay1.jpeg" alt="تطبيق رسالة - واجهة المراسلة الحديثة لأندرويد" class="hero-img">
+                    <img src="assets/images/ay1.jpeg" alt="لقطة من واجهة تطبيق رسالة" class="hero-img" width="1376" height="768" fetchpriority="high">
                 </div>
             </div>
         </div>
@@ -149,16 +143,16 @@
         </div>
         <div class="showcase-grid">
             <div class="showcase-item">
-                <img src="assets/images/ay2.jpeg" alt="شاشة الدردشة الفردية في تطبيق رسالة">
+                <img loading="lazy" decoding="async" src="assets/images/ay2.jpeg" alt="شاشة الدردشة الفردية في تطبيق رسالة">
             </div>
             <div class="showcase-item">
-                <img src="assets/images/ay3.jpeg" alt="شاشة المحادثات الجماعية في تطبيق رسالة">
+                <img loading="lazy" decoding="async" src="assets/images/ay3.jpeg" alt="شاشة المحادثات الجماعية في تطبيق رسالة">
             </div>
             <div class="showcase-item">
-                <img src="assets/images/ay4.jpeg" alt="شاشة الملف الشخصي في تطبيق رسالة">
+                <img loading="lazy" decoding="async" src="assets/images/ay4.jpeg" alt="شاشة الملف الشخصي في تطبيق رسالة">
             </div>
             <div class="showcase-item">
-                <img src="assets/images/ay5.jpeg" alt="شاشة إعدادات الخصوصية في تطبيق رسالة">
+                <img loading="lazy" decoding="async" src="assets/images/ay5.jpeg" alt="شاشة إعدادات الخصوصية في تطبيق رسالة">
             </div>
         </div>
     </section>
@@ -169,7 +163,7 @@
             <p data-en="Risala is an independent product built through a passion for technology, software development and creating meaningful digital experiences." data-ar="رسالة مشروع تقني مستقل، يُطوّر برؤية تجمع بين التكنولوجيا، التصميم، والتجربة الرقمية.">رسالة مشروع تقني مستقل، يُطوّر برؤية تجمع بين التكنولوجيا، التصميم، والتجربة الرقمية.</p>
             
             <div class="about-visual">
-                <img src="assets/images/ay7.jpeg" alt="تصميم تجريدي يعبر عن التواصل في تطبيق رسالة">
+                <img loading="lazy" decoding="async" src="assets/images/ay7.jpeg" alt="تصميم تجريدي يعبر عن التواصل في تطبيق رسالة">
             </div>
 
             <div class="founder-card">
@@ -186,14 +180,14 @@
         <div class="download-container">
             <h2 data-en="Start your next conversation." data-ar="ابدأ حكايتك مع رسالة.">ابدأ حكايتك مع رسالة.</h2>
             <p data-en="Discover Risala and experience a new approach to everyday communication." data-ar="اكتشف رسالة وابدأ تجربة تواصل مختلفة.">اكتشف رسالة وابدأ تجربة تواصل مختلفة.</p>
-            <a href="https://drive.google.com/file/d/1DomJi6JSAooV7PvcM05iyvvYNiqoo_uT/view?usp=sharing" target="_blank" class="btn-primary-large" data-en="Download Risala for Android" data-ar="تحميل رسالة لأندرويد">تحميل رسالة لأندرويد</a>
+            <a href="https://drive.google.com/file/d/1DomJi6JSAooV7PvcM05iyvvYNiqoo_uT/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-primary-large" data-en="Download Risala for Android" data-ar="تحميل رسالة لأندرويد">تحميل رسالة لأندرويد</a>
         </div>
     </section>
 
     <footer>
         <div class="footer-content">
             <div class="footer-brand">
-                <img src="assets/images/logo.png" alt="Risala Logo" style="height: 40px; margin-bottom: 10px;">
+                <img src="assets/images/logo.png" alt="شعار رسالة" class="footer-logo" width="56" height="56" loading="lazy">
                 <br>Risala | رسالة
             </div>
             <p>&copy; <span id="year"></span> Risala. All rights reserved.</p>
