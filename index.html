@@ -3,39 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Risala | رسالة — Modern Messaging Experience</title>
-    <meta name="description" content="Discover Risala, a modern messaging application designed around communication, simplicity and thoughtful digital experiences.">
+    
+    <title>Risala | رسالة — تطبيق مراسلة حديث وآمن</title>
+    <meta name="description" content="Risala (رسالة) هو تطبيق مراسلة حديث وسريع للتواصل مع من يهمك. تجربة مستخدم بسيطة، محادثات جماعية، وتحكم كامل بالخصوصية. متاح الآن لأندرويد.">
+    <meta name="keywords" content="Risala, رسالة, تطبيق مراسلة, تطبيق دردشة, messaging app, chat app, secure messaging, Android app, تطبيق أندرويد">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Ayham Belal Megdadi">
+    <link rel="canonical" href="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Risala | رسالة — تطبيق مراسلة حديث">
+    <meta property="og:description" content="تجربة تواصل حديثة تجمع بين البساطة، التصميم، والخصوصية.">
+    <meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/">
+    <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/assets/images/ay1.jpeg">
+    <meta property="og:locale" content="ar_AR">
+    <meta property="og:locale:alternate" content="en_US">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Risala | رسالة — تطبيق مراسلة حديث">
+    <meta name="twitter:description" content="تجربة تواصل حديثة تجمع بين البساطة، التصميم، والخصوصية.">
+    <meta name="twitter:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/assets/images/ay1.jpeg">
+    
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="style.css">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MobileApplication",
+      "name": "Risala | رسالة",
+      "operatingSystem": "Android",
+      "applicationCategory": "CommunicationApplication",
+      "description": "تطبيق مراسلة حديث وسريع للتواصل مع من يهمك. تجربة مستخدم بسيطة، محادثات جماعية، وتحكم كامل بالخصوصية.",
+      "url": "https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/",
+      "downloadUrl": "https://drive.google.com/file/d/1DomJi6JSAooV7PvcM05iyvvYNiqoo_uT/view?usp=sharing",
+      "image": "https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/assets/images/logo.png",
+      "author": {
+        "@type": "Person",
+        "name": "Ayham Belal Megdadi",
+        "url": "https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
 </head>
 <body>
 
-    <!-- Navbar -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#" class="brand">
                 <img src="assets/images/logo.png" alt="Risala Logo" class="logo-img" onerror="this.style.display='none'">
                 <span class="brand-text">Risala <span class="brand-ar">| رسالة</span></span>
             </a>
-            <div class="nav-links">
+            
+            <div class="nav-links" id="nav-links">
                 <a href="#home" data-en="Home" data-ar="الرئيسية">الرئيسية</a>
                 <a href="#features" data-en="Features" data-ar="الميزات">الميزات</a>
-                <a href="#privacy" data-en="Privacy" data-ar="الخصوصية">الخصوصية</a>
+                <a href="#showcase" data-en="Showcase" data-ar="لقطات">لقطات</a>
                 <a href="#about" data-en="About" data-ar="عن التطبيق">عن التطبيق</a>
                 <a href="#download" class="btn-nav" data-en="Download" data-ar="تحميل">تحميل</a>
                 <button id="lang-toggle" class="lang-btn">EN</button>
             </div>
+
             <div class="mobile-menu-btn" id="mobile-menu-btn">
                 <span></span><span></span><span></span>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+        <div class="mobile-menu-content">
+            <a href="#home" data-en="Home" data-ar="الرئيسية">الرئيسية</a>
+            <a href="#features" data-en="Features" data-ar="الميزات">الميزات</a>
+            <a href="#showcase" data-en="Showcase" data-ar="لقطات">لقطات</a>
+            <a href="#about" data-en="About" data-ar="عن التطبيق">عن التطبيق</a>
+            <a href="#download" class="btn-primary" data-en="Download" data-ar="تحميل">تحميل</a>
+            <button id="lang-toggle-mobile" class="lang-btn">EN</button>
+        </div>
+    </div>
+
     <header class="hero" id="home">
         <div class="hero-bg-glow"></div>
+        <div class="hero-bg-pattern"></div>
+        
         <div class="hero-container">
             <div class="hero-content">
                 <div class="badge" data-en="RISALA / ANDROID" data-ar="رسالة / أندرويد">رسالة / أندرويد</div>
@@ -47,22 +106,13 @@
                 </div>
             </div>
             <div class="hero-visual">
-                <!-- CSS Phone Mockup -->
-                <div class="phone-mockup">
-                    <div class="phone-screen">
-                        <!-- Placeholder for ay1.png -->
-                        <div class="screen-content">
-                            <div class="chat-header">Risala Chat</div>
-                            <div class="chat-bubble received">مرحباً بك في رسالة!</div>
-                            <div class="chat-bubble sent">تجربة تواصل حديثة</div>
-                        </div>
-                    </div>
+                <div class="hero-image-wrapper">
+                    <img src="assets/images/ay1.jpeg" alt="تطبيق رسالة - واجهة المراسلة الحديثة لأندرويد" class="hero-img">
                 </div>
             </div>
         </div>
     </header>
 
-    <!-- Features Section -->
     <section class="features" id="features">
         <div class="section-header">
             <h2 data-en="A closer look at Risala." data-ar="اكتشف تجربة رسالة.">اكتشف تجربة رسالة.</h2>
@@ -70,29 +120,58 @@
         </div>
         <div class="features-grid">
             <div class="feature-card">
+                <div class="feature-icon">💬</div>
                 <h3 data-en="Messaging" data-ar="المراسلة">المراسلة</h3>
                 <p data-en="A straightforward messaging experience designed to make conversations feel simple." data-ar="تجربة مراسلة مباشرة صُممت لتجعل المحادثات بسيطة.">تجربة مراسلة مباشرة صُممت لتجعل المحادثات بسيطة.</p>
             </div>
             <div class="feature-card">
+                <div class="feature-icon">👥</div>
                 <h3 data-en="Group Conversations" data-ar="المحادثات الجماعية">المحادثات الجماعية</h3>
                 <p data-en="Create group conversations and stay connected with multiple people." data-ar="أنشئ محادثات جماعية وابقَ على تواصل مع عدة أشخاص.">أنشئ محادثات جماعية وابقَ على تواصل مع عدة أشخاص.</p>
             </div>
             <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
                 <h3 data-en="Privacy Controls" data-ar="التحكم بالخصوصية">التحكم بالخصوصية</h3>
                 <p data-en="Manage your visibility and account settings with ease." data-ar="أدر ظهورك وإعدادات حسابك بكل سهولة.">أدر ظهورك وإعدادات حسابك بكل سهولة.</p>
             </div>
             <div class="feature-card">
+                <div class="feature-icon">👤</div>
                 <h3 data-en="Personal Profiles" data-ar="ملفات شخصية">ملفات شخصية</h3>
                 <p data-en="Personalize your profile and manage your identity." data-ar="خصص ملفك الشخصي وأدر هويتك.">خصص ملفك الشخصي وأدر هويتك.</p>
             </div>
         </div>
     </section>
 
-    <!-- About / Founder Section -->
+    <section class="showcase" id="showcase">
+        <div class="section-header">
+            <h2 data-en="Designed for you." data-ar="صُمم من أجلك.">صُمم من أجلك.</h2>
+            <p data-en="A seamless interface that puts you in control." data-ar="واجهة سلسة تضعك أنت في التحكم.">واجهة سلسة تضعك أنت في التحكم.</p>
+        </div>
+        <div class="showcase-grid">
+            <div class="showcase-item">
+                <img src="assets/images/ay2.jpeg" alt="شاشة الدردشة الفردية في تطبيق رسالة">
+            </div>
+            <div class="showcase-item">
+                <img src="assets/images/ay3.jpeg" alt="شاشة المحادثات الجماعية في تطبيق رسالة">
+            </div>
+            <div class="showcase-item">
+                <img src="assets/images/ay4.jpeg" alt="شاشة الملف الشخصي في تطبيق رسالة">
+            </div>
+            <div class="showcase-item">
+                <img src="assets/images/ay5.jpeg" alt="شاشة إعدادات الخصوصية في تطبيق رسالة">
+            </div>
+        </div>
+    </section>
+
     <section class="about" id="about">
         <div class="about-container">
             <h2 data-en="Behind Risala." data-ar="وراء رسالة.">وراء رسالة.</h2>
             <p data-en="Risala is an independent product built through a passion for technology, software development and creating meaningful digital experiences." data-ar="رسالة مشروع تقني مستقل، يُطوّر برؤية تجمع بين التكنولوجيا، التصميم، والتجربة الرقمية.">رسالة مشروع تقني مستقل، يُطوّر برؤية تجمع بين التكنولوجيا، التصميم، والتجربة الرقمية.</p>
+            
+            <div class="about-visual">
+                <img src="assets/images/ay7.jpeg" alt="تصميم تجريدي يعبر عن التواصل في تطبيق رسالة">
+            </div>
+
             <div class="founder-card">
                 <div class="founder-info">
                     <h3>Ayham Belal Megdadi</h3>
@@ -102,8 +181,8 @@
         </div>
     </section>
 
-    <!-- Download Section -->
     <section class="download" id="download">
+        <div class="download-bg-glow"></div>
         <div class="download-container">
             <h2 data-en="Start your next conversation." data-ar="ابدأ حكايتك مع رسالة.">ابدأ حكايتك مع رسالة.</h2>
             <p data-en="Discover Risala and experience a new approach to everyday communication." data-ar="اكتشف رسالة وابدأ تجربة تواصل مختلفة.">اكتشف رسالة وابدأ تجربة تواصل مختلفة.</p>
@@ -111,10 +190,12 @@
         </div>
     </section>
 
-    <!-- Footer -->
     <footer>
         <div class="footer-content">
-            <div class="footer-brand">Risala | رسالة</div>
+            <div class="footer-brand">
+                <img src="assets/images/logo.png" alt="Risala Logo" style="height: 40px; margin-bottom: 10px;">
+                <br>Risala | رسالة
+            </div>
             <p>&copy; <span id="year"></span> Risala. All rights reserved.</p>
         </div>
     </footer>
